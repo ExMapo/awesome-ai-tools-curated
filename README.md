@@ -44,6 +44,7 @@ While other directories dump 26,849+ AI tools on you, we focus on **quality cura
 | **Claude** | Advanced AI assistant with superior reasoning capabilities | General AI | [claude.ai](https://claude.ai) |
 | **Jasper AI** | AI writing assistant specialized for marketing content | Marketing | [jasper.ai](https://jasper.ai) |
 | **Notion AI** | Intelligent workspace assistant for productivity | Productivity | [notion.so](https://notion.so) |
+| **[ReMynd](https://remyndai.com)** | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support | Productivity | [remyndai.com](https://remyndai.com) |
 | **Copy.ai** | AI copywriting tool for marketing and sales content | Marketing | [copy.ai](https://copy.ai) |
 | **Writesonic** | AI writing platform for content creation | Content | [writesonic.com](https://writesonic.com) |
 | **QuillBot** | AI-powered paraphrasing and writing enhancement tool | Writing | [quillbot.com](https://quillbot.com) |
